@@ -22,6 +22,10 @@ const itemSchema = new mongoose.Schema(
       required: [true, "Description is required"],
       trim: true,
     },
+    manufactureDate: {
+      type: Date,
+      required: [true, "Manufacture Date is required"],
+    },
     imageUrl: {
       type: String,
       default: "",
